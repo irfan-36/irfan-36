@@ -1,4 +1,4 @@
-<h1 align="center">Muhammed Irfan</h1>
+<h1 align="center">Muhammed Irfan N</h1>
 
 <p align="center">
   <b>Python developer · Vibe coder · Networking · Cybersecurity</b>
