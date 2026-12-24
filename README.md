@@ -40,7 +40,7 @@
 
 ## Building now
 
-- **IKKACHI**: a pocket security gadget on an ESP32 with an OLED screen. So far: menu, clock and Wi-Fi setup. Next: Wi-Fi safety checks and attack detection.
+- **[IKKACHI](https://github.com/irfan-36/ikkachi)**: a mini Flipper Zero-style pocket tool on an ESP32 with an OLED screen. So far: menu, clock and Wi-Fi setup. Next: Wi-Fi safety checks and attack detection.
 - **AI chat assistant for a CRM**: answers questions from documents in English and Malayalam, using hybrid search (keyword plus vector) and showing its sources. Built with TypeScript, Node.js, PostgreSQL and React.
 
 ## Built before
