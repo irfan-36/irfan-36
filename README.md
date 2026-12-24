@@ -9,6 +9,10 @@
   and care about the networks and security underneath.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammed-irfan-n">Connect on LinkedIn</a>
+</p>
+
 ## What I do
 
 <table>
